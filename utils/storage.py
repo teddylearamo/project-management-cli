@@ -64,4 +64,64 @@ def add_task(task):
 
     data = load_data()
     data["tasks"].append(task.to_dict())
+    save_data(data) 
+
+def complete_task(task_id):
+    """
+    Mark a task as completed.
+    """
+
+    data = load_data()
+
+    for task in data["tasks"]:
+        if task["id"] == task_id:
+            task["status"] = "Completed"
+            save_data(data)
+            return True
+
+    return False
+
+
+def delete_task(task_id):
+    """
+    Delete a task.
+    """
+
+    data = load_data()
+
+    original_length = len(data["tasks"])
+
+    data["tasks"] = [
+        task for task in data["tasks"]
+        if task["id"] != task_id
+    ]
+
     save_data(data)
+
+    return len(data["tasks"]) < original_length
+
+
+def search_users(keyword):
+    """
+    Search users by name.
+    """
+
+    data = load_data()
+
+    return [
+        user for user in data["users"]
+        if keyword.lower() in user["name"].lower()
+    ]
+
+
+def search_projects(keyword):
+    """
+    Search projects by title.
+    """
+
+    data = load_data()
+
+    return [
+        project for project in data["projects"]
+        if keyword.lower() in project["title"].lower()
+    ]

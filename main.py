@@ -137,8 +137,7 @@ elif args.command == "list-tasks":
 
     data = load_data()
     display_tasks(data["tasks"])
-
-
+    
 else:
 
     parser.print_help()

@@ -1,0 +1,46 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Teddy",
+            "email": "teddy@email.com",
+            "projects": []
+        },
+        {
+            "id": 1,
+            "name": "Teddy",
+            "email": "teddy@gmail.com",
+            "projects": []
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "title": "CLI Tool",
+            "description": "Practice Project",
+            "due_date": "2026-08-01",
+            "tasks": []
+        },
+        {
+            "id": 1,
+            "title": "CLI App",
+            "description": "Python project",
+            "due_date": "2026-08-01",
+            "tasks": []
+        }
+    ],
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Write README",
+            "assigned_to": "Teddy",
+            "status": "Pending"
+        },
+        {
+            "id": 1,
+            "title": "Write documentation",
+            "assigned_to": "Teddy",
+            "status": "Pending"
+        }
+    ]
+}
